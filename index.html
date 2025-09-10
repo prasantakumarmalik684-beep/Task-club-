@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Club</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <meta property="og:title" content="Task Club - Unlock Your Offer!">
+    <meta property="og:description" content="An incredible opportunity is waiting for you! Share to unlock your daily earning journey.">
+    <meta property="og:image" content="https://www.yourwebsite.com/image1.webp">
+    <meta property="og:url" content="https://www.yourwebsite.com">
+    <meta property="og:type" content="website">
+
+</head>
+<body>
+
+    <div id="loading-scene">
+        <div id="typing-text"></div>
+    </div>
+
+    <div id="main-content" style="display: none;">
+
+        <nav id="navbar">
+            <h1 class="nav-text" id="animated-nav-text"></h1>
+        </nav>
+
+        <div class="banner-section">
+            <picture>
+                <source srcset="image1.webp" type="image/webp">
+                <source srcset="image2.webp" type="image/webp">
+                <img src="image3.webp" alt="Task Club Banner" class="banner-image">
+            </picture>
+        </div>
+
+        <div class="paragraph-section">
+            <p><strong>■ Unlock Your Exclusive Offer & Start Earning Daily with Task Club! ■</strong></p>
+            <p>An incredible opportunity is waiting for you! Simply share this page with 5 friends on WhatsApp to instantly unlock the special "Claim Offer" button. This is your golden ticket to begin your digital earning journey!</p>
+            <p><strong>Here's What You Get When You Join Task Club:</strong></p>
+            <ul>
+                <li><i class="fas fa-coins text-gold"></i> <strong>Instant ₹15 Bonus:</strong> As soon as you register with your phone number and email ID, we’ll credit a ₹15 welcome bonus straight to your account!</li>
+                <li><i class="fas fa-user-plus text-green"></i> <strong>Earn ₹200 Per Referral:</strong> Invite your friends and earn a fantastic reward of ₹200 for every single person who successfully joins through your link. The more you share, the more you earn!</li>
+                <li><i class="fas fa-calendar-alt text-blue"></i> <strong>Daily Earning Schedule:</strong> Put your earnings on autopilot! Just connect your WhatsApp to our system for 4 hours each day and watch your income grow effortlessly.</li>
+            </ul>
+        </div>
+
+        <div class="buttons-section">
+            <div id="share-counter" class="share-meter">Shares: 0/5</div>
+            <button id="whatsapp-share-btn" class="share-btn">
+                <i class="fab fa-whatsapp"></i> Share on WhatsApp
+            </button>
+            <button id="claim-offer-btn" class="claim-btn locked" disabled>
+                <i class="fas fa-lock"></i> Claim Offer
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
